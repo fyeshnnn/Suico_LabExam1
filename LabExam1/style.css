@@ -1,0 +1,83 @@
+
+:root{
+  --bg: #f6f2fb;
+  --card: #efe7fb;
+  --accent: #a78bfa;
+  --muted: #9b8fbf;
+  --text: #2c2540;
+  --danger: #e07a7a;
+  --glass: rgba(255,255,255,0.6);
+}
+
+*{box-sizing:border-box;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;}
+body{
+  margin:0;
+  background: linear-gradient(180deg,var(--bg),#fff);
+  color:var(--text);
+  padding:24px;
+  -webkit-font-smoothing:antialiased;
+}
+
+.container{
+  max-width:980px;
+  margin:0 auto;
+}
+
+.header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:18px;
+}
+
+.logo{
+  display:flex;
+  gap:12px;
+  align-items:center;
+}
+.logo .mark{
+  width:48px;height:48px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#d6bcfd);
+  display:flex;align-items:center;justify-content:center;color:white;font-weight:700;box-shadow:0 6px 18px rgba(167,139,250,0.18);
+}
+h1{font-size:20px;margin:0}
+
+.card{
+  background:var(--card);
+  border-radius:12px;
+  padding:18px;
+  box-shadow:0 8px 30px rgba(54,40,80,0.06);
+  margin-bottom:16px;
+}
+
+.form-column {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.form-column label {
+  font-weight: bold;
+  margin-top: 5px;
+}
+.form-column input, 
+.form-column button {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+button{
+  padding:10px 14px;border-radius:10px;border:0;background:var(--accent);
+  color:white;font-weight:600;cursor:pointer;box-shadow:0 8px 20px rgba(167,139,250,0.12);
+}
+.btn-ghost{background:transparent;color:var(--accent);border:1px solid rgba(167,139,250,0.12)}
+.table{width:100%;border-collapse:collapse;margin-top:12px}
+.table th, .table td{padding:10px;text-align:left;border-bottom:1px solid rgba(44,37,64,0.04)}
+.actions a{margin-right:8px;text-decoration:none;font-size:13px}
+.actions .del{color:var(--danger)}
+
+.topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.search{display:flex;gap:8px;align-items:center}
+.search input{width:220px}
+
+.note{font-size:13px;color:var(--muted);margin-top:8px}
+.footer{margin-top:18px;text-align:center;color:var(--muted);font-size:13px}
